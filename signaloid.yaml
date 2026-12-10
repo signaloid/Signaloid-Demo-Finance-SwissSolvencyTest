@@ -1,0 +1,45 @@
+MinimumCore:
+      Class: C0Pro
+      Microarchitecture: Mercury
+      DependencyTracking: Advanced
+      MemorySize: 256000
+      Precision: 64
+
+TraceVariables:
+    - File: "main.c"
+      LineNumber: 41
+      Expression: "outputVariables[0:5]"
+
+BenchmarkingVariables:
+    - VariableName: outputVariables[0]
+      VariableDescription: Market Risk P&L
+      OutputObject: Distribution
+      CommandLineArguments: -S 0
+    - VariableName: outputVariables[1]
+      VariableDescription: Market Risk ES
+      OutputObject: Scalar
+      CommandLineArguments: -S 1
+    - VariableName: outputVariables[2]
+      VariableDescription: Aggregated Loss
+      OutputObject: Distribution
+      CommandLineArguments: -S 2
+    - VariableName: outputVariables[3]
+      VariableDescription: Aggregated ES
+      OutputObject: Scalar
+      CommandLineArguments: -S 3
+    - VariableName: outputVariables[4]
+      VariableDescription: Capital Allocation
+      OutputObject: Distribution
+      CommandLineArguments: -S 4
+    - VariableName: outputVariables[5]
+      VariableDescription: LSMC Prediction
+      OutputObject: Distribution
+      CommandLineArguments: -S 5
+
+BenchmarkingAllOutputs:
+    - CommandLineArguments: -S 0
+    - CommandLineArguments: -S 1
+    - CommandLineArguments: -S 2
+    - CommandLineArguments: -S 3
+    - CommandLineArguments: -S 4
+    - CommandLineArguments: -S 5
