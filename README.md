@@ -133,9 +133,7 @@ C = \begin{pmatrix}
 \end{pmatrix}.
 ```
 
-<!-- vale Vale.Spelling = NO -->
 The application draws $`Z = L\,W`$, where $W$ is a vector of independent standard normals and $L$ is the lower-triangular factor of $C$ from its Cholesky decomposition [25]. The delta-gamma approximation of the portfolio profit and loss is [2, 3, 5]
-<!-- vale Vale.Spelling = YES -->
 
 ```math
 \text{P\&L} = \sum_{i} \delta_i\,\Delta X_i + \frac{1}{2}\sum_{i} \gamma_i\,(\Delta X_i)^2.
@@ -227,7 +225,6 @@ Monte Carlo runs with 100,000 samples give approximately:
 ```
 
 ## References
-<!-- vale Vale.Spelling = NO -->
 <!-- vale Signaloid.Ampersand = NO -->
 
 ### Regulatory framework
@@ -269,7 +266,6 @@ Monte Carlo runs with 100,000 samples give approximately:
 ### Numerical methods
 25. Golub, G.H. & Van Loan, C.F. (2013). *Matrix Computations*. 4th edition. Johns Hopkins University Press. Used for Cholesky decomposition.
 <!-- vale Signaloid.Ampersand = YES -->
-<!-- vale Vale.Spelling = YES -->
 
 ### Signaloid
 26. [Signaloid Developer Documentation](https://docs.signaloid.io)
